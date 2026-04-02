@@ -30,19 +30,6 @@ class ProductPage extends StatelessWidget {
             return Column(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
-               /* AnimatedSwitcher(
-                  duration: const Duration(milliseconds: 500),
-                  transitionBuilder: (child, animation) {
-                    return FadeTransition(
-                      opacity: animation,
-                      child: ScaleTransition(
-                        scale: animation,
-                        child: child,
-                      ),
-                    );
-                  },
-                  child:
-                ),*/
                 Text(
                   "₹${state.price.toStringAsFixed(2)}",
                   key: ValueKey(state.price),
